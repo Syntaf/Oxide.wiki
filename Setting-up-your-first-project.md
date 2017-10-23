@@ -5,7 +5,7 @@ Thanks to Cargo, setting up an oxide project is stupid-simple! Firstly, you'll n
     Created binary (application) `myprogram` project
 ```
 
-we're specifying `--bin` here in order to create a binary project (something that compiles into an executable). Next, we'll head into the _myprogram_ directory and open up the cargo.toml to add the oxide and rustty dependency:
+we're specifying `--bin` here in order to create a binary project (something that compiles into an executable). Next, go head into the _myprogram_ directory and open up the cargo.toml to add the oxide and rustty dependency:
 
 ```toml
 [package]
