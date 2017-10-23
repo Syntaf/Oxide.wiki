@@ -18,9 +18,9 @@ rustty = "*"
 rustty-oxide = "*"
 ```
 
-Remember that Oxide is an **extension** on rustty, not a standalone terminal graphics library! Rustty will be responsible for event handling and low level screen rendering, while Oxide will provide high level UI components for building beautiful GUI's.
+Remember that Oxide is an **extension** on rustty, not a standalone terminal graphics library. Rustty will be responsible for event handling and low level screen rendering, while Oxide will provide high level UI components for building beautiful GUI's.
 
-Lastly, we'll need to include the two crates in our _main.rs_ file and we're done! The program should compile and run.
+Lastly, we'll need to include the two crates in our _main.rs_ file. The project should now compile and run.
 
 ```rust
 // main.rs
@@ -31,3 +31,5 @@ fn main() {
     println!("Wow it worked!");
 }
 ```
+
+Check out the next section **Oxide Widgets** for a walk-through on the default UI components and how to use them.
