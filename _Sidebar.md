@@ -1,7 +1,7 @@
 # Getting Started
 [[Installation]]
 
-[[Creating a project]]
+[[Setting up your first project]]
 
 # Using oxide widgets
 
