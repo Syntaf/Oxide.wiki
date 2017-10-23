@@ -1,5 +1,4 @@
 # Getting Started
-[[Installation]]
 
 [[Setting up your first project]]
 
