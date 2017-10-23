@@ -5,7 +5,7 @@
 
 # Using oxide widgets
 
-[[First oxide-rustty program]]
+[[Dialogs and Layouts]]
 
 [[Handling user input]]
 
