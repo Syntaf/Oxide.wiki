@@ -2,13 +2,13 @@
 
 [[Setting up your first project]]
 
-# Using oxide widgets
+# Oxide Widgets
+
+[[Labels and Buttons]]
 
 [[Dialogs and Layouts]]
 
-[[Handling user input]]
-
-[[Using a canvas]]
+[[Canvases]]
 
 # Advanced usage
 [[Creating custom widgets]]
