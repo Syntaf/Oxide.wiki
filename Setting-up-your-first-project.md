@@ -23,6 +23,7 @@ Remember that Oxide is an **extension** on rustty, not a standalone terminal gra
 Lastly, we'll need to include the two crates in our _main.rs_ file and we're done! The program should compile and run.
 
 ```rust
+// main.rs
 extern crate rustty;
 extern crate rustty_oxide as oxide;
 
