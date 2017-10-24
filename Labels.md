@@ -70,7 +70,7 @@ The next line tells oxide that we want to draw a border around the label. Note t
 
 The following two lines set the text, and align the text within the label. `set_text` can take either `String` as an argument, or a `&'static str` like we did here. `align_text` accepts a horizontal and vertical alignment, and a tuple specifying the margins starting from the _top left corner of the text_
 
-```
+```rust
 my_label.pack(&term, HorizontalAlign::Middle, VerticalAlign::Middle, (0,0));
 ```
 
@@ -83,7 +83,7 @@ Above, we choose to align the label in respect to the terminal because we aren't
 
 When your GUI's become more advanced, it's really helpful to be able to align components with respect to other widgets and not just the global terminal grid. In later pages you'll see just how awesome `pack` is!
 
-```
+```rust
 my_label.draw(&mut term);
 ```
 
