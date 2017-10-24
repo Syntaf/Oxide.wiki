@@ -4,7 +4,9 @@
 
 # Oxide Widgets
 
-[[Labels and Buttons]]
+[[Labels]]
+
+[[Buttons]]
 
 [[Dialogs and Layouts]]
 
