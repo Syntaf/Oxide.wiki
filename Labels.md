@@ -24,6 +24,7 @@ fn main() {
     }
 }
 ```
+<sup>output</sup>
 
 When you run this with `cargo run`, rustty will render an empty screen and await the 'q' key to be pressed before quitting. Nothing special here, but it's important to setup your program structure first. Now lets add an oxide label:
 
@@ -59,6 +60,7 @@ fn main() {
     }
 }
 ```
+<sup>output</sup>
 
 When you run the project this time, you'll get a lovely label in the center of your screen. Here's what each new block of code does:
 
