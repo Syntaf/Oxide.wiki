@@ -66,12 +66,27 @@ my_label.align_text(HorizontalAlign::Middle, VerticalAlign::Middle, (0,0));
 ```
 Here is where the label initialization is done, with `Label::new`. The label constructor accepts two arguments: a column width and column height. If text ends up extending beyond this defined size, oxide will simply truncate that text. 
 
-The next line tells oxide that we want to draw a border around the label. `draw_box()` is actually from the trait `Widget`, meaning we can draw a border around **any** oxide widget. The next two lines set the text, and align the text within the label. `set_text` can take either `String` as an argument, or a `&'static str` like we did here. `align_text` accepts a horizontal and vertical alignment, and a tuple specifying the margins starting from the _top left corner of the text_
+The next line tells oxide that we want to draw a border around the label. Note that `draw_box()` is actually from the trait `Widget`, meaning we can draw a border around **any** oxide widget. 
+
+The following two lines set the text, and align the text within the label. `set_text` can take either `String` as an argument, or a `&'static str` like we did here. `align_text` accepts a horizontal and vertical alignment, and a tuple specifying the margins starting from the _top left corner of the text_
 
 ```
 my_label.pack(&term, HorizontalAlign::Middle, VerticalAlign::Middle, (0,0));
 ```
+
 This line deserves it's own section because packing is a big reason why Oxide makes it easy to build GUI's. `pack` comes from the `Widget` trait (again meaning all oxide widgets can be packed), and accepts 4 arguments:
-* An immutable reference to our rustty terminal
+* An immutable reference to another widget, or terminal
 * A horizontal and vertical alignment specification
 * A horizontal and vertical margin
+
+Above, we choose to align the label in respect to the terminal because we aren't using any Dialogs or Layouts (which are discussed later in the Wiki), and we specify centering on the horizontal and vertical alignment. 
+
+When your GUI's become more advanced, it's really helpful to be able to align components with respect to other widgets and not just the global terminal grid. In later pages you'll see just how awesome `pack` is!
+
+```
+my_label.draw(&mut term);
+```
+
+Last but not least, we need to actually render our widget to the terminal. Since Oxide is only an extension library to rustty, we can't bind our widgets rendering to the internal flow of rustty. Instead, we manually draw what we want at the end of our main loop _before_ swapping buffers. 
+
+Any widget you create in Oxide will require a `draw` call, and that might make you think 'won't the bottom of my loop get filled with a bunch of draw calls' and we can answer 'no, wait till the dialog section!'.
