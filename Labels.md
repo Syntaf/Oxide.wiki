@@ -10,7 +10,19 @@ use std::time::Duration;
 use rustty::{Terminal, Event};
 
 fn main() {
-    
+    let mut term = Terminal::new().unwrap();
+
+    'main: loop {
+        while let Some(Event::Key(ch)) = term.get_event(Duration::from_secs(0)).unwrap() {
+            match ch {
+                'q' => break 'main,
+                _   => {}
+            }
+        }
+
+        term.swap_buffers().unwrap();
+    }
+}
 ```
 
 When you run this with `cargo run`, rustty will render an empty screen and await the 'q' key to be pressed before quitting. Nothing special here, but it's important to setup your program structure first. Now lets add an oxide label:
